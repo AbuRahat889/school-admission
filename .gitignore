@@ -28,8 +28,6 @@ pnpm-debug.log*
 coverage/
 
 # ---------- Env / secrets ----------
-.env
-.env.*
 !.env.example
 
 # ---------- Docker ----------
@@ -38,8 +36,8 @@ docker-compose.override.yml
 
 # ---------- Editors / OS ----------
 .idea/
-.vscode/*
 !.vscode/extensions.json
 *.swp
 .DS_Store
 Thumbs.db
+config.bat
